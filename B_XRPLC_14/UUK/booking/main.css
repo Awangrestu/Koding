@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, sans-serif;
+  color: #0b2540;
+  margin: 0;
+  padding: 40px;
+  text-align: center;
+}
+
+.container {
+  width: 800px;
+  margin: auto;
+}
+
+.logo {
+  color: #2f56ff;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+.logo2 {
+  color: black;
+}
+
+.logo span {
+  color: #2f56ff;
+}
+
+.steps {
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #999;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.main-content {
+  display: table;
+  width: 100%;
+  text-align: left;
+}
+
+.left, .right {
+  display: table-cell;
+  vertical-align: top;
+  width: 50%;
+  padding: 10px 20px;
+}
+
+.room-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.room-title {
+  font-size: 16px;
+  margin-bottom: 3px;
+}
+
+.room-location {
+  color: #999;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.room-price {
+  font-size: 14px;
+  color: #0b2540;
+}
+
+form {
+  display: block;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 300px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 5px;
+  align-content: center;
+}
+
+.book {
+  background: #2f56ff;
+  color: white;
+}
+
+.cancel {
+  background: #eee;
+  color: #555;
+}

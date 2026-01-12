@@ -1,0 +1,345 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    display: flex;
+    background-color: white;
+    gap: 750px;
+    padding: 25px;
+    width: 100%;
+    box-shadow: 0 0 8px 0px;
+    
+}
+
+.kanan-isi ul{
+    display: flex;
+    gap: 60px; 
+}
+
+.kanan-isi ul li{
+    list-style: none;
+}
+
+.kanan-isi ul li a{
+    text-decoration: none;
+    color: #152C5B;
+}
+
+.awal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 80px;
+    width: 1170px;
+    margin-top: 50px;
+}
+.atas{
+    justify-content: center;
+    text-align: center;
+}
+
+.paragraf{
+    text-align: left;
+    line-height: 20px;
+    width: 1170px;
+    display: flex;
+
+
+}
+
+.paragraf h3{
+    color: #152C5B;
+    font-weight: 500;
+}
+
+.paragraf p{
+    color: #B0B0B0;
+    font-weight: lighter;
+}
+
+.start-kiri{
+    width: 60%;
+}
+
+.start-kanan{
+    width: 30%;
+    height:350px;
+    border: solid 2px gray;
+    border-radius: 10px;
+    padding: 70px;
+    margin: 20px;
+    line-height: 50px;
+}
+
+.start-kanan p{
+    color: #152C5B;
+}
+
+.bwh{
+    line-height: 20px;
+    width: 60%;
+    margin-top: -150px;
+}
+
+.img-bwh{
+    display: flex;
+    gap: 60px;
+}
+
+.buton{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(199, 199, 199);
+}
+
+.btn-{
+    background-color: rgb(244, 52, 52);
+    width: 50px;
+    height: 50px;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    border-radius: 5px;
+}
+
+.btn2{
+    background-color: rgb(38, 232, 38);
+    width: 50px;
+    height: 50px;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    border-radius: 5px  ;
+}
+
+.span{
+    color: #152C5B;
+    width: 60px;
+}
+
+.buton2{
+    background-color: rgb(199, 199, 199);
+    justify-content: space-between;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    color: #152C5B;
+}
+
+.buton2 img{
+    transform: translateX(-95px);
+}
+
+.y{
+    color: #152C5B;
+    font-weight: bold;
+}
+
+.btn1{
+    background-color: rgb(53, 53, 255);
+    justify-content: center;
+    display: flex;
+    border-radius: 5px;
+    box-shadow: 0 0 10px blue;
+}
+
+.btn1 a{
+    color: white;
+    text-decoration: none;
+}
+
+.img{
+    color: gray;
+    border-radius: 15px;
+}
+
+.img h4{
+    color: #152C5B;
+}
+
+.img img{
+    width: 260px;
+    border-radius: 15px;
+    display: block;
+    
+}
+
+.pop{
+    position: absolute;
+    background-color: #FF498B;
+    padding: 8px 15px;
+    top: 0px;
+    left: 130px;
+    white-space: nowrap;
+    border-bottom-left-radius: 15px;
+    color: white;
+}
+
+.treasure{
+    margin-top: 50px;
+    line-height: 30px;
+}
+
+.kanan-bwh{
+    margin: 70px;
+    padding: 40px;
+    line-height: 30px;
+    gap: 30px;
+}
+
+.card{
+    position: relative;
+    padding: 35px;
+    border: 2px solid gray;
+    border-radius: 15px;
+    width: 260px;
+    height: 380px;
+}
+
+.btn3{
+    background-color: blue;
+    justify-content: center;
+    display: flex;
+    padding: 10px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px blue;
+}
+
+.btn3 a{
+    text-decoration: none;
+    color: white;
+}
+
+.kaki{
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+    line-height: 30px;
+}
+
+.kaki-kaki h4{
+    color: #123780;
+}
+
+.kaki-kaki p{
+    color: gray;
+}
+
+footer{
+    border-top: rgb(143, 143, 143) 2px solid;
+    height: 250px;
+}
+.container {
+    width: 800px;
+    margin: auto;
+}
+
+.logo {
+    color: #2f56ff;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+.logo2 {
+    color: black;
+}
+
+.logo span {
+    color: #2f56ff;
+}
+
+.steps {
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #999;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.main-content {
+  display: table;
+  width: 100%;
+  text-align: left;
+}
+
+.left, .right {
+  display: table-cell;
+  vertical-align: top;
+  width: 50%;
+  padding: 10px 20px;
+}
+
+.room-image {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.room-title {
+  font-size: 16px;
+  margin-bottom: 3px;
+}
+
+.room-location {
+  color: #999;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.room-price {
+  font-size: 14px;
+  color: #0b2540;
+}
+
+form {
+  display: block;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 13px;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  width: 300px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 5px;
+  align-content: center;
+}
+
+.book {
+  background: #2f56ff;
+  color: white;
+}
+
+.cancel {
+  background: #eee;
+  color: #555;
+}
